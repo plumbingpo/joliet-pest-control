@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jolietpestcontrolco.com/sitemap.xml
